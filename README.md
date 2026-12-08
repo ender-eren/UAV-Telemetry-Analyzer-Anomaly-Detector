@@ -21,8 +21,7 @@ A Python-based telemetry analysis tool that processes UAV flight logs (`CSV`) to
 ### Installation & Usage
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+    (https://github.com/ender-eren/UAV-Telemetry-Analyzer-Anomaly-Detector.git)
    ```
 2. Install the required dependencies:
    ```bash
